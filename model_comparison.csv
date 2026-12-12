@@ -1,0 +1,5 @@
+Model,CV R2,Test R2,MAE,RMSE
+Linear Regression,0.9568,0.9043,0.921,1.57
+Ridge Regression,0.9534,0.9028,0.921,1.583
+Random Forest,0.8939,0.6638,1.261,2.944
+Gradient Boosting,0.8992,0.8355,0.935,2.059
